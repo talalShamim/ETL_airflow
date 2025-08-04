@@ -1,0 +1,7 @@
+project:
+  name: health_etl
+
+mounts:
+  - source: ./data
+    target: /data
+    readOnly: true
